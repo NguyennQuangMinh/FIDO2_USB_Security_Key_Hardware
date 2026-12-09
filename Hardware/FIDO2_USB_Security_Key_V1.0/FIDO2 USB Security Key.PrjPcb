@@ -56,7 +56,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=0
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -116,6 +116,10 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=GFRISBHG
+
+[GeneratedDocument1]
+DocumentPath=Project Outputs for FIDO2 USB Security Key\Design Rule Check - PCB_V1.html
+DItemRevisionGUID=
 
 [Configuration1]
 Name=Sources
@@ -1071,7 +1075,9 @@ UpdateToLatestRevision=1
 PartTypes=0
 
 [NetInfos]
-Net1=NetName=GND|NetColor=clBlack
+Net1=NetName=GND|NetColor=$00FF6E6E
+Net2=NetName=VDD_NRF|NetColor=$008E00C5
+Net3=NetName=VUSB|NetColor=$006E6EFF
 
 [Comparison Options]
 ComparisonOptions0=Kind=Net|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
