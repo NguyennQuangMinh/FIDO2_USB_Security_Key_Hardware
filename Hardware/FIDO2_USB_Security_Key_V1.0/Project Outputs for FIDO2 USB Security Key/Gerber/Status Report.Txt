@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : PCB Document [PCB_V1.0.PcbDoc]
+   Generated File[PCB_V1.0-RoundHoles.TXT]
+   Generated File[PCB_V1.0-SlotHoles.TXT]
+   Generated File[PCB_V1.0.LDP]
+   Generated File[PCB_V1.0.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 10:07:37 SA On 10/12/2026

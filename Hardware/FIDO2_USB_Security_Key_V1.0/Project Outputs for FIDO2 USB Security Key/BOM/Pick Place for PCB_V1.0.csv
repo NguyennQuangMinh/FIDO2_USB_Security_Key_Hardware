@@ -1,0 +1,36 @@
+Altium Designer Pick and Place Locations
+D:\Minh\Project_Personal\FIDO2_USB_Security_Key\Hardware\FIDO2_USB_Security_Key_V1.0\Project Outputs for FIDO2 USB Security Key\BOM\Pick Place for PCB_V1.0.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       10/12/26
+Time:       10:03
+Revision:   1e799b7059809660aa483c296a1a29e246af5c69
+Variant:    No variations
+Units used: mil
+
+"Designator","Comment","Layer","Footprint","Center-X(mil)","Center-Y(mil)","Rotation","Description"
+"X1","XRCGB32M000F2P01R0","TopLayer","OSC_XRCGB32M000F2P01R0","879.685","511.575","0","Crystal 32MHz ±20ppm (Tol) ±20ppm (Stability) 8pF FUND 100Ohm 4-Pin SMD T/R"
+"U1","NRF52840-QIAA-R7","TopLayer","NORDIC_NRF52840-QIAA-R7","680.000","275.000","0","NRF52840 Series 1 MB Flash 2.4 GHz 802.15.4/Bluetooth Transceiver - AQFN-73"
+"SW1","EVQ-P3401P","TopLayer","SW_EVQ-P3401P","335.000","551.476","0","Switch Tactile N.O. SPST Rectangular Button Gull Wing 0.05A 12VDC 2.2N SMD T/R"
+"R3","RC0402FR-075K1L","TopLayer","RESC1005X40N","170.000","505.000","0","62.5mW Thick Film Resistors 50V ±100ppm/? ±1% 5.1kO 0402 Chip Resistor - Surface Mount ROHS"
+"R2","RC0402JR-070RL","TopLayer","RESC1005X40N","460.000","390.000","0","GENERAL PURPOSE CHIP RESISTOR Metal Glaze/thick Film, 0.0625W, 0ohm, Surface Mount, 0402"
+"R1","RC0402FR-075K1L","TopLayer","RESC1005X40N","155.000","215.000","270","62.5mW Thick Film Resistors 50V ±100ppm/? ±1% 5.1kO 0402 Chip Resistor - Surface Mount ROHS"
+"LED1","APTF1616SEEZGKQBKC","TopLayer","LED_APTF1616SEEZGKQBKC","905.000","158.000","180","LED Tri-Color Blue/Green/Hyper Red 460nm/515nm/630nm 4-Pin SMD T/R"
+"J1","USB4155-03-C","TopLayer","GCT_USB4155-03-C_REVA","78.465","279.606","270","USB Connector, 24 Contact(s), Female, Right Angle, Surface Mount Terminal, Plug"
+"H1","Thround Hole 1*6 2.54mm","TopLayer","CONN_68000-408HLF_AMP","1130.000","320.000","270",""
+"D1","SP0503BAHTG","TopLayer","SOT143","325.000","350.000","270","SP050xBA Series 8.5 V 30 pF Triple Uni-Directional TVS Avalanche Diode-SOT143-4"
+"C13","CC0402MRX5R5BB106","TopLayer","CAP_CC0402_YAG","260.000","450.000","0","6.3V 10uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+"C12","CC0402KRX7R9BB104","TopLayer","CAP_CC0402_YAG","750.000","100.000","180","50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+"C11","CC0402KRX7R9BB104","TopLayer","CAP_CC0402_YAG","750.000","50.000","0","50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+"C10","CC0402MRX5R5BB475","TopLayer","CAP_CC0402_YAG","580.000","70.000","180","6.3V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+"C9","CC0402MRX5R5BB475","TopLayer","CAP_CC0402_YAG","485.000","165.000","0","6.3V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+"C8","CC0402KRX7R9BB104","TopLayer","CAP_CC0402_YAG","1040.000","217.500","90","50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+"C7","CC0402MRX5R5BB475","TopLayer","CAP_CC0402_YAG","485.000","220.000","0","6.3V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+"C6","CC0402KRX7R9BB821","TopLayer","CAP_CC0402_YAG","875.000","235.000","180","50V 820pF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+"C5","CC0402JRNPO9BN101","TopLayer","CAP_CC0402_YAG","875.000","355.000","180","50V 100pF NP0 ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+"C4","CC0402KRX5R6BB105","TopLayer","CAP_CC0402_YAG","875.000","295.000","180","Multilayer Ceramic Capacitors MLCC – SMD/SMT; YAGEO; CC0402KRX5R6BB105; 1 µF; 0402; 10 V; 10 V"
+"C3","CC0402KRX5R6BB105","TopLayer","CAP_CC0402_YAG","570.000","455.000","180","Multilayer Ceramic Capacitors MLCC – SMD/SMT; YAGEO; CC0402KRX5R6BB105; 1 µF; 0402; 10 V; 10 V"
+"C2","CC0402CRNPO9BN8R0","TopLayer","CAP_CC0402_YAG","790.000","520.000","270","0402 8 pF 50 V ±0.25 pF Tolerance NP0 SMT Multilayer Ceramic Capacitor"
+"C1","CC0402CRNPO9BN8R0","TopLayer","CAP_CC0402_YAG","879.985","420.000","0","0402 8 pF 50 V ±0.25 pF Tolerance NP0 SMT Multilayer Ceramic Capacitor"
